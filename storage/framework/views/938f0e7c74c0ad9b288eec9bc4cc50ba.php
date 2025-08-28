@@ -57,4 +57,4 @@
     </script>
 </body>
 </html>
-<?php /**PATH D:\PNP\semester 8\tugas akhir\bahan 2\backend_batik_minangkabau\vendor\laravel\framework\src\Illuminate\Foundation\Providers/../resources/exceptions/renderer/components/layout.blade.php ENDPATH**/ ?>
+<?php /**PATH /Users/ardyansyah/semester 8 tugas akhir/Backend_batik_mobile_v2/vendor/laravel/framework/src/Illuminate/Foundation/Providers/../resources/exceptions/renderer/components/layout.blade.php ENDPATH**/ ?>
